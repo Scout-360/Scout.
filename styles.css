@@ -1,0 +1,164 @@
+/* Estilos Gerais */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    color: #333;
+    margin: 0;
+    padding: 0;
+}
+
+a {
+    text-decoration: none; /* Remove o sublinhado dos links */
+    color: inherit; /* Mantém a cor do texto do elemento pai */
+}
+
+.cabecalho {
+    background-color: #004d99; /* Azul escuro */
+    color: white;
+    padding: 20px 0;
+    text-align: center;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.container {
+    max-width: 1200px;
+    margin: 20px auto;
+    padding: 0 20px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+}
+
+/* Estilo do Cartão de Atleta na Página Inicial */
+.cartao-atleta-resumo {
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    padding: 15px;
+    width: 200px; /* Largura para o cartão de resumo */
+    text-align: center;
+    transition: transform 0.3s ease;
+}
+
+.cartao-atleta-resumo:hover {
+    transform: translateY(-5px); /* Efeito ao passar o mouse */
+}
+
+.cartao-atleta-resumo img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%; /* Imagem redonda */
+    object-fit: cover;
+    margin-bottom: 10px;
+}
+
+.nome-atleta-resumo {
+    color: #0056b3;
+    margin: 0;
+    font-size: 1.2em;
+}
+
+/* Estilo para a página de detalhes do atleta */
+.perfil-atleta {
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    padding: 30px;
+    max-width: 800px;
+    margin: 30px auto;
+}
+
+.perfil-atleta h2, .perfil-atleta h3 {
+    color: #0056b3;
+    border-bottom: 2px solid #ddd;
+    padding-bottom: 5px;
+}
+
+.perfil-atleta p {
+    line-height: 1.6;
+}
+
+.secao-detalhes {
+    margin-top: 25px;
+}
+
+.secao-detalhes h4 {
+    color: #007bff;
+    margin-top: 15px;
+    border-left: 3px solid #007bff;
+    padding-left: 10px;
+}
+
+.secao-detalhes ul {
+    list-style-type: none;
+    padding-left: 0;
+}
+
+.secao-detalhes li {
+    background: #eef;
+    margin-bottom: 5px;
+    padding: 8px;
+    border-radius: 4px;
+}
+
+
+/* ... código CSS anterior ... */
+
+/* Estilos para a lista de atletas */
+.container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    padding: 20px;
+}
+
+/* Estilos para o cartão de atleta */
+.cartao-atleta-resumo {
+    background-color: #fff;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    text-decoration: none;
+    color: #333;
+    padding: 20px;
+    width: 200px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.cartao-atleta-resumo:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+}
+
+.cartao-atleta-resumo img {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 10px;
+}
+
+.nome-atleta-resumo {
+    font-size: 1.2em;
+    margin: 0;
+}
+
+/* --- Media Query para Dispositivos Móveis --- */
+@media (max-width: 768px) {
+    .container {
+        /* Permite que o Flexbox reorganize os itens */
+        display: flex;
+        flex-direction: row; /* Alinha os itens na horizontal */
+        flex-wrap: wrap; /* Permite quebra de linha */
+        justify-content: center; /* Centraliza os itens */
+        gap: 15px; /* Espaço menor entre os cartões */
+    }
+
+    .cartao-atleta-resumo {
+        /* Define a largura para que dois cartões caibam lado a lado */
+        width: 45%;
+        min-width: 150px;
+    }
+}
